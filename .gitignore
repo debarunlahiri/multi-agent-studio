@@ -1,0 +1,58 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Hugging Face and model caches
+.cache/
+huggingface/
+hf-cache/
+models/
+data/*.npz
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+*.onnx_data
+*.pt
+*.pth
+*.ckpt
+
+# Generated images and documents
+outputs/*
+!outputs/.gitkeep
+
+# Logs and temporary downloads
+*.log
+*.tmp
+*.temp
+*.part
+*.lock
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

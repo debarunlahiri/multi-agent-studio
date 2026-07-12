@@ -1,0 +1,37 @@
+{
+  "queries": [
+    {
+      "id": "employee_by_id",
+      "enabled": false,
+      "description": "Find basic office employee information using an employee ID.",
+      "examples": [
+        "Who is employee 1042?",
+        "Show the department and title for an employee."
+      ],
+      "parameters": ["employee_id"],
+      "sql": "SELECT employee_id, full_name, job_title, department_name, office_location FROM office_employee_directory_v WHERE employee_id = :employee_id"
+    },
+    {
+      "id": "department_directory",
+      "enabled": false,
+      "description": "List employees and contact details for a department.",
+      "examples": [
+        "Who works in finance?",
+        "Show the directory for the HR department."
+      ],
+      "parameters": ["department_name"],
+      "sql": "SELECT employee_id, full_name, email_address, phone_number, office_location FROM office_employee_directory_v WHERE UPPER(department_name) = UPPER(:department_name) ORDER BY full_name"
+    },
+    {
+      "id": "office_holidays",
+      "enabled": false,
+      "description": "Show office holidays within a date range.",
+      "examples": [
+        "What office holidays are coming up?",
+        "List holidays between two dates."
+      ],
+      "parameters": ["start_date", "end_date"],
+      "sql": "SELECT holiday_date, holiday_name, office_location FROM office_holidays_v WHERE holiday_date BETWEEN TO_DATE(:start_date, 'YYYY-MM-DD') AND TO_DATE(:end_date, 'YYYY-MM-DD') ORDER BY holiday_date"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+mcp>=1.10.0
+accelerate>=1.8.0
+diffusers>=0.34.0
+fastapi>=0.115.0
+numpy>=2.0.0
+oracledb>=3.1.0
+pypdf>=5.7.0
+python-docx>=1.2.0
+python-dotenv>=1.1.0
+safetensors>=0.5.3
+sentencepiece>=0.2.0
+sentence-transformers>=5.0.0
+torch>=2.5.0
+transformers>=4.53.0
+uvicorn>=0.34.0

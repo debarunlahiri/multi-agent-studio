@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "multi-agent-studio": {
+      "command": "node",
+      "args": [
+        "launch.mjs"
+      ],
+      "env": {
+        "HF_HUB_DISABLE_TELEMETRY": "1"
+      }
+    }
+  }
+}
